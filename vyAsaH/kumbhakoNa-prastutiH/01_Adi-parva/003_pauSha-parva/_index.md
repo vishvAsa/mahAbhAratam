@@ -45,6 +45,6 @@ unicode_script: devanagari
 तेनैवमुक्ता भ्रातरस्तस्य तथा चक्रुः । 	020B  
 स तथा भ्रातॄन्संदिश्य तक्षशिलां प्रत्यभिप्रतस्थे तं च देशं वशे स्थापयामास ॥	020C  
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="01-dhaumya-shixA/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="02-uttanka-shixA/"></div>
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="03-sarpasatrachodanA/"></div> 
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled url="01-dhaumya-shixA/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled url="02-uttanka-shixA/"></div>
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled url="03-sarpasatrachodanA/"></div> 

@@ -97,7 +97,7 @@ unicode_script: devanagari
 भारतस्येतिहासस्य धर्मेणान्वीक्ष्य तां गतिम् ॥ 	040c  
 प्रविश्य योगं ज्ञानेन सोऽपश्यत्सर्वमन्ततः ॥\' 	041ac  
 
-<div class="js_include" includetitle="true" newlevelforh1="3" unfilled url="sRShTikathA/"></div>  
+<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="sRShTikathA/"></div>  
 
 
 इह सर्वमनुक्रान्तमुक्तं ग्रन्थस्य लक्षणम् ।	064a  
