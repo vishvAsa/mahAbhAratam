@@ -211,13 +211,6 @@ Now in this connection is cited an old narrative of the famed words of Bhṛgu w
 
 “अत्राप्युदाहरन्तीममितिहासं पुरातनम् ।” This is a characteristic phrase with which the narratives are inserted into the Śānti Parvā dialogs and occurs repeatedly in the great epic. 
 </details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-भीष्म उवाच।  
-अत्राप्युदाहरन्तीममितिहासं पुरातनम्।  
-भृगुणाऽभिहितं शास्त्रं भरद्वाजाय पृच्छते ॥५॥
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -720,12 +713,6 @@ The nebulous heights are its head, the earth its feet, and the directions the ar
 It is thus the one which is worshiped, all pervasive, and known to be endless. In all elements and made up all the elements this cannot be understood by the untrained souls. 
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-स एष भगवान्विष्णुरनन्त इति विश्रुतः।  
-सर्वभूतात्मभूतस्थो दुर्विज्ञेयो कृतात्मभिः ॥२०॥
-</details>
-
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 सर्वभूतानामात्मभूतोऽहङ्कारस्तत्स्थः ॥२०॥
@@ -840,13 +827,6 @@ _भृगुजीने कहा—_ मुने! यह आकाश तो
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 This sky is limitless, served by siddhas and Caraṇas, it is delightful and contains various regions, and neither its end nor its beginning can be reached. 
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-भृगुरुवाच।  
-अनन्तमेतदाकाशं सिद्धदैवतसेवितम्।  
-रम्यं नानाश्रयाकीर्णं यस्यान्तो नाधिगम्यते ॥२३॥
 </details>
 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
@@ -1072,12 +1052,6 @@ Thus are the limits of the great substance of water. The celestial find it diffi
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 The nature of heat, gas, liquid and solid is actually like that of space, with their divisions known through knowledge of substance. 
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-अग्निमारुततोयानां वर्णाः क्षितितलस्य च।  
-आकाशादवगृह्यन्ते भिद्यन्ते तत्त्वदर्शनात् ॥३०॥
 </details>
 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
@@ -1313,13 +1287,6 @@ _भृगुने कहा—_ मुने! मानसदेवका ज�
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 A form of Mānasa became Brahmā. The lotus like form is the solid element which provides a substratum for [Brahmā]. 
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-भृगुरुवाच।  
-मानसस्येह या मूर्तिर्ब्रह्मत्वं समुपागता।  
-तस्यासनविधानार्थं पृथिवी पद्ममुच्यते ॥३७॥
 </details>
 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>

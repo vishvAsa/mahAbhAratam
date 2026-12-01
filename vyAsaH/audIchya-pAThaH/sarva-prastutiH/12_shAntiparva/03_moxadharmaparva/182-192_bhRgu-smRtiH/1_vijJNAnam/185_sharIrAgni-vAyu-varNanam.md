@@ -94,13 +94,6 @@ _भृगुने कहा—_ ब्रह्मन्! निष्पा�
 I shall, O sage, speak to you of the path by which  the gaseous element moves, and how, O sinless one, that mighty substance causes the bodies of organisms to move. 
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-भृगुरुवाच।  
-वायोर्गतिमहं ब्रह्मन् कथयिष्यामि तेऽनघ।  
-प्राणिनामनिलो देहान् यथा चेष्टयते बली ॥२॥
-</details>
-
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अत्रोत्तरमग्निर्मूर्धेति मन्त्रार्थमनुसरन्नाह - वायोरित्यादिना कथयिष्यामि अग्नेः शारीरत्वम् उक्त्वेति भावः ॥२॥
@@ -298,12 +291,6 @@ That unifying metabolic process, which operates in these three, is called Udāna
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 That metabolic process, which operates, residing in all the joints and nerves of beings’ bodies, is called Vyāna.  
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-सन्धिष्वपि च सर्वेषु सन्निविष्टस्तथाऽनिलः।  
-शरीरेषु मनुष्याणां व्यान इत्युपदिश्यते ॥८॥
 </details>
 </details>
 

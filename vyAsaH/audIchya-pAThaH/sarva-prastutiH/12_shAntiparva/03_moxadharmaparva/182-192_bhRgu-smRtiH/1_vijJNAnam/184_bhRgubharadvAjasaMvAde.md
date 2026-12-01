@@ -134,13 +134,6 @@ _भृगुजीने कहा—_ मुने! ये पाँच भू
 Those elements which are further undefinable are known as “Mahā”, hence these elements are known as Mahābhūtas. 
 </details>
 
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-भृगुरुवाच।  
-अमितानां महाशब्दो यान्ति भूतानि सम्भवम्।  
-ततस्तेषां महाभूतशब्दोऽयमुपपद्यते ॥३॥
-</details>
-
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
 
 अमितत्वमेव महच्छब्दार्थो न त्वबाध्यत्वमित्याह- अमितानामिति । अमितेषु अमितत्वादित्यर्थः । यतः सम्भवं यान्ति ततो हेतोर्भूतानीत्यर्थः । ततश्चानन्तत्वोत्पन्नत्वयोरुभयत्राविशेषात् न व्यावहारिकप्रातिभासिकयोर्महाभूतसङ्घयोर्भेद इत्यर्थः ॥३॥
@@ -376,13 +369,6 @@ _भृगुजीने कहा—_ मुने! यद्यपि वृ�
 <details><summary>मानसतरङ्गिणीकृत्</summary>
 
 Without doubt the plants have space and solidity contained within them. It is due to this these put forth flowers and fruits from within them. 
-</details>
-
-<details><summary>मूलम् (नील-कण्ठ-पाठः)</summary>
-
-भृगुरुवाच।  
-घनानामपि वृक्षाणामाकाशोऽस्ति न संशयः।  
-तेषां पुष्पफलव्यक्तिर्नित्यं समुपपद्यते ॥१०॥
 </details>
 
 <details><summary>नील-कण्ठ–चतुर्-धरः</summary>
