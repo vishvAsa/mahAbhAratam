@@ -394,26 +394,48 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ऋतुवध-प्राप्तमन्युना च दक्षेण भूयस्तपसा चात्मानं संयोज्य  
-त्रिनेत्रा-कृतिर् अन्या ललाटे रुद्रस्योत्पादिता ॥ २५ ॥
+क्रतु-वध-प्राप्त-मन्युना च दक्षेण  
+भूयस् तपसा चात्मानं संयोज्य  
+त्रिनेत्राकृतिर् अन्या ललाटे रुद्रस्योत्पादिता ॥ २५ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मानसतरङ्गिणीकृत्</summary>
+
+And by Dakṣa, who was seized with wrath over the destruction of his sacrifice, and who united himself once more with fierce austerity, another one in the form of a third eye was produced upon the forehead of Rudra.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
 ऋतुवधप्राप्तमन्युना च दक्षेण भूयस्तपसा चात्मानं संयोज्य त्रिनेत्राकृतिरन्या ललाटे रुद्रस्योत्पादिता ॥ २५ ॥
 </details>
+
+<details><summary>मानसतरङ्गिणीकृत् - टिप्पनी</summary>
+
+This is an interesting case where IMO the southern recension preserves better readings of ancient brāhmaṇa-like text passages. Thus, it illustrates the problems in creating "critical editions"
+</details>
+
+
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-त्रिपुर-वधार्थं दीक्षामुपगतस्य रुद्रस्य उशनसा जटाः शिरस उत्कृत्याग्नौ प्रयुक्तास् ततः प्रादुर्-भूता  
-भुजगास् तैरस्य भुजगैः पीड्यमानः कण्ठो नीलताम् उपगतः ।  
-पूर्वे च मन्वन्तरे स्वायम्भुवे नारायण-हस्त-बन्ध-ग्रहणान् नील-कण्ठत्वम् उपनीतः ॥ २६ ॥
+त्रिपुर-वधार्थं दीक्षाम् उपगतस्य रुद्रस्य  
+उशनसा जटाः शिरस उत्कृत्याग्नौ प्रयुक्ताः।  
+ततः प्रादुर्-भूता भुजगास् तैरस्य भुजगैः पीड्यमानः कण्ठो नीलताम् उपगतः ।  
+पूर्वे च मन्वन्तरे स्वायम्भुवे  
+नारायण-हस्त-बन्ध-ग्रहणान् नील-कण्ठत्वम् उपनीतः ॥ २६ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+
+<details><summary>मानसतरङ्गिणीकृत्</summary>
+
+When Rudra had undergone ritual initiation for the purpose of slaying Tripura, Uśanas severed the matted locks from his head and cast them into the sacred fire. From that [fire] serpents sprang forth. Constricted by those serpents of his, His throat took on a dark-blue hue. And in the previous Svāyambhuva Manvantara, He had [already] been brought to the state of having a blue throat due to being seized in the grip of Nārāyaṇa’s hand.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -423,14 +445,36 @@ unicode_script = "devanagari"
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अमृतोत्पादने पुनर् भक्षणतां वायु-समीकृतस्य विषस्योपगतश् च तद् भक्षणम् इति तन्-निमित्तम् एव चन्द्र-कला ब्रह्मणा निहिता ।  
+अमृतोत्पादने पुनर्  
+भक्षणतां वायु-समीकृतस्य विषस्योपगतश् च तद् भक्षणम्  
+इति तन्-निमित्तम् एव चन्द्र-कला ब्रह्मणा निहिता ।  
 आङ्गिरसबृहस्पतेर् उपस्पृशतो न प्रसादं गतवत्यः किलापः ।  
-अथ बृहस्पतिरद्भ्यश्चुक्रोध यस्मान्ममोपस्पृशतः कलुषीभूता न च प्रसादमुपगतास्ततस्माद् अद्य-प्रभृति झषम् अकर-मत्स्य कच्छपजन्तुमण्डूकसङ्कीर्णाः कलुषीभवतेति ।  
+अथ बृहस्पतिर् अद्भ्यश् चुक्रोध यस्मान्ममोपस्पृशतः कलुषीभूता न च प्रसादमुपगतास्ततस्माद् अद्य-प्रभृति झषम् अकर-मत्स्य कच्छपजन्तुमण्डूकसङ्कीर्णाः कलुषीभवतेति ।  
 तदा प्रभृत्यापो यादोभिः सङ्कीर्णाः कलुषीभवतेति ।  
 तदा प्रभृत्यापो यादोभिः सङ्कीर्णाः संवृत्ताः ॥ २७ ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मानसतरङ्गिणीकृत्</summary>
+
+Furthermore, during the churning of the ambrosia, He undertook the swallowing of the poison that had been gathered together by Vāyu\*. Because He swallowed that [poison], for that very reason a digit of the Moon (cooling – medicinal via the connection to soma) was placed [upon His head] by Brahmā.
+
+Once, it is told, as Bṛhaspati, son of Aṅgiras, was sipping water for ritual purification, the waters did not become clear. Then Bṛhaspati grew angry at the waters [and cursed them]: "Since you became turbid as I was performing ritual ablution and did not become clear, therefore from this day forth be ever turbid and teeming with large fish, crocodiles, smaller fish, turtle, water-creatures, and frogs!" From that time onward, the waters became teeming with aquatic beasts
+</details>
+
+<details><summary>मानसतरङ्गिणीकृत् - टिप्पनी</summary>
+
+The notable point of mentioning Vāyu here is that is hearkens to an ancient motif from the Keśī-sūkta of the Ṛgveda:
+
+> vāyúr asmā upā́manthat pináṣṭi smā kunannamā́ |  
+keśī́ viṣásya pā́treṇa yád rudréṇā́pibat sahá || (RV 10.136.07)  
+For him, Vāyu has churned [it]; Kunannamā́ crushes it,  
+Keśīn drank from the cup of poison together with Rudra.
+
+Right there, Vāyu is the one churning the poison which Rudra then drinks. This archaic mytheme persisted down to these prose elements in the Mahābharata, suggesting possible descent from old brāhmaṇa fragments.
+</details>
+
 
 <details><summary>मूलम्</summary>
 
