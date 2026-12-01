@@ -764,7 +764,7 @@ _क्षमं_ मम सहानेन,
 इति नारायणार्य-व्याख्यायाम् अपि नानुष्ठान-विरोधः।  
 
 
-<div class="js_include" url="/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/venkaTanAtha-sammarshaH" newLevelForH1="5" includeTitle="false"> </div>
+<div class="js_include" url="/mahAbhAratam/vyAsaH/shlokashaH/bhagavad-gItA-parva/meta/venkaTanAtha-sammarshaH" newLevelForH1="1" includeTitle="false"> </div>
 </details>
 
 <details><summary>आदिदेवानन्दः</summary>
